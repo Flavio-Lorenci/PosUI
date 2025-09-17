@@ -1,0 +1,11 @@
+# dependencies
+node_modules
+.next
+coverage
+# build outputs
+out
+dist
+# misc
+.DS_Store
+.env*
+.vscode/tasks.json

@@ -1,0 +1,154 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Format codebase with Prettier",
+			"type": "shell",
+			"command": "npm run format:check",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Apply formatting with Prettier",
+			"type": "shell",
+			"command": "npm run format",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Verify formatting is clean",
+			"type": "shell",
+			"command": "npm run format:check",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Re-run format check after ignore",
+			"type": "shell",
+			"command": "npm run format:check",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run ESLint",
+			"type": "shell",
+			"command": "npm run lint",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Jest tests",
+			"type": "shell",
+			"command": "npm test --silent",
+			"args": [],
+			"isBackground": false,
+			"group": "test"
+		},
+		{
+			"label": "Install missing testing deps",
+			"type": "shell",
+			"command": "npm i -D babel-jest @babel/preset-env @babel/preset-react @babel/preset-typescript @testing-library/dom",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Re-run ESLint after useEffect patch",
+			"type": "shell",
+			"command": "npm run lint",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Jest after setup",
+			"type": "shell",
+			"command": "npm test --silent",
+			"args": [],
+			"isBackground": false,
+			"group": "test"
+		},
+		{
+			"label": "Re-run Jest after test fix",
+			"type": "shell",
+			"command": "npm test --silent",
+			"args": [],
+			"isBackground": false,
+			"group": "test"
+		},
+		{
+			"label": "Run ESLint CLI",
+			"type": "shell",
+			"command": "npm run lint",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Install ESLint flat config compat",
+			"type": "shell",
+			"command": "npm i -D @eslint/eslintrc @types/eslint__eslintrc",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run ESLint with flat config",
+			"type": "shell",
+			"command": "npm run lint",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run ESLint and Jest after changes",
+			"type": "shell",
+			"command": "npm run lint && npm test --silent",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run ESLint and Jest to verify",
+			"type": "shell",
+			"command": "npm run lint && npm test --silent",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Re-run ESLint and Jest after cleanup",
+			"type": "shell",
+			"command": "npm run lint && npm test --silent",
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run lint (npm) after deleting legacy files",
+			"type": "shell",
+			"command": "npm run lint",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
